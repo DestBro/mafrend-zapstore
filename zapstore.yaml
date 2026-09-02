@@ -1,41 +1,54 @@
 # Zapstore publishing config — https://zapstore.dev/docs/publish
-# Published with zsp: SIGN_WITH=nsec1... ~/go/bin/zsp publish
+# Published with zsp after release validation; see Documentation/Technical/Zapstore_Release_Guide.md.
 
-# Metadata source repository (must be public for whitelisting)
+# Public metadata and release repository used for publisher verification and APK hosting.
 repository: https://github.com/DestBro/mafrend-zapstore
 
-# App Icon (will be pulled from the public repository)
-icon: icon.png
-
-# Release notes file
-release_notes: release_notes.txt
-
-# Release source: zsp will automatically find the latest APK from the repo above.
-# If you want to force a specific version, you can use a direct link here.
-# release_source: https://github.com/DestBro/mafrend-zapstore/releases/download/v1.0/androidApp-release.apk
-
-name: Mafrend (Alpha)
-summary: A map-based social network (Alpha) — exclusive to Zapstore.
+name: Mafrend
+summary: The living map for private groups, nearby places, and real conversations.
 
 description: |
-  Mafrend is a map-based social network where you can chat with your
-  destination.
+  Turn the places around you into conversations.
 
-  This is an early Alpha version, currently available exclusively via
-  Zapstore for testing.
+  Mafrend is a map-first social network for discovering places, joining nearby
+  conversations, and bringing private groups onto a shared living map.
 
-  Explore places on the map, connect with people around them, and chat —
-  built on the Nostr protocol.
+  What you can do:
+  - Explore places and group activity from an interactive map.
+  - Open a place to see its context and start a conversation.
+  - Create Marmot-based private groups with encrypted messages and media.
+  - Invite people with shareable links and review access requests.
+  - Share places with your group and find them again on the group map.
+  - Message friends directly with replies, emoji reactions, forwarding, copy and unsend actions, rich link previews, and photo galleries.
+  - Use a portable Nostr identity instead of being locked into a closed social graph.
+
+  Mafrend 1.2 is an alpha release. Your feedback will directly shape the map,
+  group experience, and the road to a stable release.
 
 website: https://mafrend.com
 
+# `maps` is intentionally first: Zapstore's publisher-controlled classification
+# is tag-based. Membership in the curated Maps stack is managed separately by its curator.
 tags:
-  - social
   - maps
+  - location
+  - social
+  - private-groups
   - chat
   - nostr
+  - discovery
 
-# Relay whitelisting: The relay verifies your identity by checking this
-# file in the public repository defined above.
-# This MUST match the Nostr key you sign with (SIGN_WITH).
+# Store media. These files are synchronized to the public metadata repository.
+icon: store-assets/zapstore/icon.png
+images:
+  - store-assets/zapstore/screenshots/01-living-map.png
+  - store-assets/zapstore/screenshots/02-private-groups.png
+  - store-assets/zapstore/screenshots/03-encrypted-group-chat.png
+  - store-assets/zapstore/screenshots/04-group-map.png
+  - store-assets/zapstore/screenshots/05-share-and-join.png
+  - store-assets/zapstore/screenshots/06-encrypted-invitations.png
+
+release_notes: release_notes.txt
+
+# Relay whitelisting. This must match the Nostr key used by the authorized signer.
 pubkey: npub19jvs7ry26263w3l6h4hst46t0fsukcmyhhmmshh8rsavfqd95xnsa5guks

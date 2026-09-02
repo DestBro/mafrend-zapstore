@@ -1,4 +1,15 @@
-# Release 1.1.0-alpha
+# Mafrend 1.2.0-alpha — Private groups meet the living map
 
-- Added deep-links support for places on the map, with people in the chat or outside the app.
-- Bug fixes
+Mafrend’s biggest alpha release yet brings private groups into the map-first social experience.
+
+## Highlights
+
+- Marmot-based private groups — Create focused encrypted spaces for friends, communities, trips, and shared interests.
+- Shareable invitations — Invite people with secure links, review access requests, and manage group membership.
+- A map for every group — Share places with your group and revisit recent group activity directly on the map.
+- Encrypted group media — Send private photos that are encrypted before storage and available only inside the group.
+- Stronger direct messages — Use replies, emoji reactions, forwarding, copy and unsend actions, rich link previews, and multi-image galleries in one-to-one chats.
+- Clearer close-up maps — Nearby messages separate into individual markers as you zoom in, while overlapping activity opens a simple message list.
+- Place deep links — Open shared places directly in Mafrend.
+
+This remains an alpha release. We have also improved reliability, accessibility, and cross-platform behavior while laying the groundwork for a stable public launch.
