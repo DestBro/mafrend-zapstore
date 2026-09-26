@@ -5,25 +5,36 @@
 repository: https://github.com/DestBro/mafrend-zapstore
 
 name: Mafrend
-summary: The living map for private groups, nearby places, and real conversations.
+summary: Conversations, places, and time-bound location updates on one shared map.
 
 description: |
-  Turn the places around you into conversations.
+  The missing context of places.
 
-  Mafrend is a map-first social network for discovering places, joining nearby
-  conversations, and bringing private groups onto a shared living map.
+  Mafrend brings conversations, shared places, and time-bound location updates
+  together on one map. It gives a place the context of the people and messages
+  around it, whether you are sharing a destination one-to-one or planning with
+  a private circle.
+
+  Share a rich POI link in chat and open the place directly in Mafrend. Keep a
+  useful destination close to its conversation instead of losing the plan in a
+  stream of messages.
+
+  When a trip, community, or close circle needs a private space, create a
+  Marmot-based private group. Its creator is the initial admin, responsible for
+  membership, shareable invite links, and access requests. Members can exchange
+  encrypted messages and media, save durable Group Places, and send explicit
+  time-bound User Location Messages when an “I’m here” update matters.
 
   What you can do:
-  - Explore places and group activity from an interactive map.
-  - Open a place to see its context and start a conversation.
-  - Create Marmot-based private groups with encrypted messages and media.
-  - Invite people with shareable links and review access requests.
-  - Share places with your group and find them again on the group map.
-  - Message friends directly with replies, emoji reactions, forwarding, copy and unsend actions, rich link previews, and photo galleries.
-  - Use a portable Nostr identity instead of being locked into a closed social graph.
+  - Explore the living map with real-time conversations, places, and location updates.
+  - Chat one-to-one with rich replies, reactions, link previews, and media.
+  - Create private encrypted groups with shareable invite links and encrypted media.
+  - Save shared group places and coordinate with time-bound location messages.
+  - Discover user profiles, verified identities, and place reviews.
+  - Share places, map views, and profiles via deep links and QR codes.
+  - Use your portable Nostr identity with no platform lock-in.
 
-  Mafrend 1.2 is an alpha release. Your feedback will directly shape the map,
-  group experience, and the road to a stable release.
+  Mafrend 1.3 is an alpha release as we continue refining the living map.
 
 website: https://mafrend.com
 
@@ -36,17 +47,16 @@ tags:
   - private-groups
   - chat
   - nostr
-  - discovery
 
 # Store media. These files are synchronized to the public metadata repository.
-icon: store-assets/zapstore/icon.png
+icon: assets/icon.png
 images:
-  - store-assets/zapstore/screenshots/01-living-map.png
-  - store-assets/zapstore/screenshots/02-private-groups.png
-  - store-assets/zapstore/screenshots/03-encrypted-group-chat.png
-  - store-assets/zapstore/screenshots/04-group-map.png
-  - store-assets/zapstore/screenshots/05-share-and-join.png
-  - store-assets/zapstore/screenshots/06-encrypted-invitations.png
+  - assets/screenshots/01-living-map.png
+  - assets/screenshots/02-private-groups.png
+  - assets/screenshots/03-encrypted-group-chat.png
+  - assets/screenshots/04-group-map.png
+  - assets/screenshots/05-share-and-join.png
+  - assets/screenshots/06-encrypted-invitations.png
 
 release_notes: release_notes.txt
 

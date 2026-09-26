@@ -1,15 +1,14 @@
-# Mafrend 1.2.0-alpha — Private groups meet the living map
+# Mafrend 1.3.0-alpha - Profiles, Updated Map Engine, and Adopted the new Marmot spec
 
-Mafrend’s biggest alpha release yet brings private groups into the map-first social experience.
+Mafrend 1.3.0-alpha brings user profiles, a faster map engine, updated private groups, smoother map markers, screenshot sharing, and chat improvements.
 
 ## Highlights
 
-- Marmot-based private groups — Create focused encrypted spaces for friends, communities, trips, and shared interests.
-- Shareable invitations — Invite people with secure links, review access requests, and manage group membership.
-- A map for every group — Share places with your group and revisit recent group activity directly on the map.
-- Encrypted group media — Send private photos that are encrypted before storage and available only inside the group.
-- Stronger direct messages — Use replies, emoji reactions, forwarding, copy and unsend actions, rich link previews, and multi-image galleries in one-to-one chats.
-- Clearer close-up maps — Nearby messages separate into individual markers as you zoom in, while overlapping activity opens a simple message list.
-- Place deep links — Open shared places directly in Mafrend.
+- User Profiles (In Progress) - View profiles from chats and reviews, including bios, photos, follower counts, verified IDs, relays, and reviews. Share via QR code or link. (Some parts are still in progress.)
+- Updated Map Engine - Upgraded to the latest map rendering engine. Moving around the map will feel noticeably different and smoother, with faster style loading and better GPS accuracy.
+- New Marmot Spec (Breaking Change) - Upgraded private groups to the new Marmot spec for stronger encryption. Note: Backward-incompatible with older alpha group chats.
+- Faster Group Map Markers - Group places and location messages render faster, stay firmly pinned during pans and zooms without lag, and expand cleanly when clustered.
+- Quick Map Screenshot Sharing - A new map button captures a clean map image (without buttons or overlays) and opens the system share sheet.
+- Chat and Relay Fixes - Faster direct message delivery, smart relay routing, smoother chat scrolling, and live relay health tracking.
 
-This remains an alpha release. We have also improved reliability, accessibility, and cross-platform behavior while laying the groundwork for a stable public launch.
+This remains an alpha release as we continue refining the living map.
