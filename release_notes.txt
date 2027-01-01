@@ -1,14 +1,23 @@
-# Mafrend 1.3.0-alpha - Profiles, Updated Map Engine, and Adopted the new Marmot spec
+# Mafrend 1.4.0-beta: Global Map Notes, 3D Globe, Web App, Collections, and Bunker Login
 
-Mafrend 1.3.0-alpha brings user profiles, a faster map engine, updated private groups, smoother map markers, screenshot sharing, and chat improvements.
+Mafrend 1.4.0-beta brings global Map Notes on a 3D globe, Map Lenses with personal User Maps and Place Collections, NIP-46 bunker login, an instant WebAssembly web app, 14 languages, and major speed and multithreading upgrades.
 
-## Highlights
+Watch the Mafrend showcase video: https://github.com/DestBro/mafrend-zapstore#product-showcase-video
+Learn more and launch on the web: https://mafrend.com and https://web.mafrend.com
 
-- User Profiles (In Progress) - View profiles from chats and reviews, including bios, photos, follower counts, verified IDs, relays, and reviews. Share via QR code or link. (Some parts are still in progress.)
-- Updated Map Engine - Upgraded to the latest map rendering engine. Moving around the map will feel noticeably different and smoother, with faster style loading and better GPS accuracy.
-- New Marmot Spec (Breaking Change) - Upgraded private groups to the new Marmot spec for stronger encryption. Note: Backward-incompatible with older alpha group chats.
-- Faster Group Map Markers - Group places and location messages render faster, stay firmly pinned during pans and zooms without lag, and expand cleanly when clustered.
-- Quick Map Screenshot Sharing - A new map button captures a clean map image (without buttons or overlays) and opens the system share sheet.
-- Chat and Relay Fixes - Faster direct message delivery, smart relay routing, smoother chat scrolling, and live relay health tracking.
+## What's new since 1.3.0-alpha
 
-This remains an alpha release as we continue refining the living map.
+* Instant Web App on WebAssembly (https://web.mafrend.com): Open Mafrend directly in your browser without installing anything, including Nostr browser extension (NIP-07) sign-in.
+* NIP-46 Bunker Login: Remote signer login is now supported across Android, Web, and upcoming Desktop builds.
+* Responsive & Foldable Layouts: Adaptive UI built for phones, foldables, tablets, and full desktop widescreen mode on the web.
+* Global Map Notes: Read and publish location-pinned notes worldwide with photos, videos, comments, replies, smart map clustering, and global scroll navigation to see what people on Nostr are sharing across every continent.
+* 3D Globe Projection: Zoom smoothly from neighborhood streets all the way out to a full interactive 3D Earth.
+* User Maps & Map Lenses: Every person now has a public map footprint that anyone can explore directly through Map Lenses.
+* Place Collections (Private & Public): Save favorite spots into private plans or publish curated collections to share through Map Lenses.
+* Refreshed User Profiles: Profiles now bring together a person's Map Notes, place reviews, and public collections alongside a direct Open Map view.
+* Refreshed Notifications: Rebuilt with clearer unread indicators and stronger delivery reliability.
+* Localization in 14 Languages: Full translations with instant in-app language switching.
+* Mute & Block Controls: Mute and block unwanted accounts today, with broader anti-spam defenses and a dedicated reporting workflow arriving later this year.
+* Chat Controls, Marmot Updates & Performance: Improved chat message actions, Marmot encrypted space updates, and deep multithreading, memory, and map rendering optimizations.
+
+Showcase video 3D device model credits (CC-BY-4.0: jackbaeten, DatSketch, MajdyModels, Ranguel via Sketchfab) and OpenStreetMap / OpenFreeMap map data attributions are documented at https://github.com/DestBro/mafrend-zapstore/blob/main/media/CREDITS.md.

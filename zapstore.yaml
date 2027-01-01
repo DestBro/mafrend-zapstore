@@ -1,64 +1,72 @@
-# Zapstore publishing config — https://zapstore.dev/docs/publish
+# Zapstore publishing config: https://zapstore.dev/docs/publish
 # Published with zsp after release validation; see Documentation/Technical/Zapstore_Release_Guide.md.
 
-# Public metadata and release repository used for publisher verification and APK hosting.
-repository: https://github.com/DestBro/mafrend-zapstore
-
+# Public metadata and release repository used for publisher verification, showcase media, and APK hosting.
+# It is also the release source: zsp reads the latest GitHub release of this repository.
+repository: https://github.com/destbro/mafrend-zapstore
+# Only the single release APK produced by `./kotlin build -m androidApp -v release` is a
+# publishable asset; this keeps resolution unambiguous alongside showcase media.
+match: 'androidApp-release\.apk$'
 name: Mafrend
-summary: Conversations, places, and time-bound location updates on one shared map.
-
+summary: The social network on the map. Global map notes, place collections, user maps, and encrypted chats on Nostr.
 description: |
-  The missing context of places.
+    A social layer for real places.
 
-  Mafrend brings conversations, shared places, and time-bound location updates
-  together on one map. It gives a place the context of the people and messages
-  around it, whether you are sharing a destination one-to-one or planning with
-  a private circle.
+    Mafrend brings global Map Notes, personal User Maps, private and public Place
+    Collections, encrypted conversations, and messages on the map together on one
+    interactive vector map and 3D globe.
 
-  Share a rich POI link in chat and open the place directly in Mafrend. Keep a
-  useful destination close to its conversation instead of losing the plan in a
-  stream of messages.
+    Scroll Map Notes across every continent to see what people on Nostr are living
+    around the world, complete with photos, videos, comments, replies, and smooth
+    map clustering. Switch Map Lenses to explore anyone's public map footprint,
+    read place reviews, or save favorite cafes and viewpoints into private plans
+    and shareable city guides.
 
-  When a trip, community, or close circle needs a private space, create a
-  Marmot-based private group. Its creator is the initial admin, responsible for
-  membership, shareable invite links, and access requests. Members can exchange
-  encrypted messages and media, save durable Group Places, and send explicit
-  time-bound User Location Messages when an “I’m here” update matters.
+    When plans are private, chat one-to-one with end-to-end encryption (NIP-17) or
+    coordinate with close friends inside an invite-only encrypted space powered by
+    the Marmot protocol. Pin shared venues so meeting spots never get lost in chat
+    history, exchange encrypted photos, and post messages on the map that remain
+    visible on the map UI for others for the display duration you choose.
 
-  What you can do:
-  - Explore the living map with real-time conversations, places, and location updates.
-  - Chat one-to-one with rich replies, reactions, link previews, and media.
-  - Create private encrypted groups with shareable invite links and encrypted media.
-  - Save shared group places and coordinate with time-bound location messages.
-  - Discover user profiles, verified identities, and place reviews.
-  - Share places, map views, and profiles via deep links and QR codes.
-  - Use your portable Nostr identity with no platform lock-in.
+    Your identity stays yours. Sign in with your Nostr key or a NIP-46 bunker
+    signer on Android, or open Mafrend instantly in your browser at
+    https://web.mafrend.com (powered by WebAssembly, zero install, with NIP-07
+    browser extension login), across phones, foldables, tablets, and desktop
+    screens in 14 languages.
 
-  Mafrend 1.3 is an alpha release as we continue refining the living map.
+    What you can do:
+    * Explore an interactive vector map and 3D globe through Map Lenses for Map Notes, User Maps, reviews, and Place Collections.
+    * Read and publish Map Notes worldwide with photos, videos, comments, replies, and clustered continent-to-continent scrolling.
+    * Save favorite places into private plans or public collections to share curated local guides.
+    * Chat privately one-to-one (NIP-17) or inside Marmot-encrypted private spaces with pinned places and messages on the map.
+    * Sign in with NIP-46 bunker signers, manage your Nostr relays (NIP-65) and Blossom media servers, and mute or block unwanted accounts.
+    * Use Mafrend in 14 languages on Android phones and foldables, or directly on the web at https://mafrend.com and https://web.mafrend.com.
 
+    Watch the product showcase film (with full 3D model CC-BY-4.0 and OpenStreetMap credits):
+    https://github.com/DestBro/mafrend-zapstore#product-showcase-video
 website: https://mafrend.com
-
 # `maps` is intentionally first: Zapstore's publisher-controlled classification
 # is tag-based. Membership in the curated Maps stack is managed separately by its curator.
 tags:
-  - maps
-  - location
-  - social
-  - private-groups
-  - chat
-  - nostr
-
+    - maps
+    - location
+    - social
+    - places
+    - chat
+    - nostr
+supported_nips: ["01", "02", "05", "07", "17", "19", "27", "44", "46", "51", "59", "65", "78", "92", "98"]
 # Store media. These files are synchronized to the public metadata repository.
 icon: assets/icon.png
 images:
-  - assets/screenshots/01-living-map.png
-  - assets/screenshots/02-private-groups.png
-  - assets/screenshots/03-encrypted-group-chat.png
-  - assets/screenshots/04-group-map.png
-  - assets/screenshots/05-share-and-join.png
-  - assets/screenshots/06-encrypted-invitations.png
-
+    - assets/screenshots/01-3d-globe.png
+    - assets/screenshots/02-global-map-notes.png
+    - assets/screenshots/03-map-lenses.png
+    - assets/screenshots/04-place-collections.png
+    - assets/screenshots/05-user-profile-map.png
+    - assets/screenshots/06-encrypted-chat.png
 release_notes: release_notes.txt
-
-# Relay whitelisting. This must match the Nostr key used by the authorized signer.
-pubkey: npub19jvs7ry26263w3l6h4hst46t0fsukcmyhhmmshh8rsavfqd95xnsa5guks
+# Publisher identity comes exclusively from the signer (SIGN_WITH in .env):
+# npub19jvs7ry26263w3l6h4hst46t0fsukcmyhhmmshh8rsavfqd95xnsa5guks.
+# A `pubkey` key has no effect in zsp v2 and is deliberately omitted.
+# GitHub metadata is still consulted, but every explicit value above wins over it.
+metadata_sources: [github]
