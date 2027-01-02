@@ -39,7 +39,7 @@ The 3D device scenes in the showcase videos and hero render incorporate the foll
 
 ### Map Data & Cartography
 
-* Map data `© OpenStreetMap contributors` ([openstreetmap.org/copyright](https://www.openstreetmap.org/copyright), ODbL), styled and served via [OpenFreeMap](https://openfreemap.org/) and [OpenMapTiles](https://openmaptiles.org/) with [MapLibre](https://maplibre.org/).
+* Map data `© OpenStreetMap contributors` ([openstreetmap.org/copyright](https://www.openstreetmap.org/copyright), ODbL), styled and served via [OpenFreeMap](https://openfreemap.org/) and [OpenMapTiles](https://openmaptiles.org/) with [MapLibre](https://maplibre.org/) and [MapLibre Compose](https://maplibre.org/maplibre-compose/) ([GitHub](https://github.com/maplibre/maplibre-compose)).
 
 ## Repository Role
 

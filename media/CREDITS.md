@@ -22,4 +22,4 @@ The 3D device scenes in `Mafrend_Your_World_On_The_Map.mp4`, `Mafrend_Social_Ree
 ## Map Data & Cartography Attributions
 
 * Map data `© OpenStreetMap contributors` ([openstreetmap.org/copyright](https://www.openstreetmap.org/copyright), ODbL).
-* Vector tiles and map styling served via [OpenFreeMap](https://openfreemap.org/) and [OpenMapTiles](https://openmaptiles.org/), rendered with [MapLibre](https://maplibre.org/).
+* Vector tiles and map styling served via [OpenFreeMap](https://openfreemap.org/) and [OpenMapTiles](https://openmaptiles.org/), rendered with [MapLibre](https://maplibre.org/) and [MapLibre Compose](https://maplibre.org/maplibre-compose/) ([GitHub](https://github.com/maplibre/maplibre-compose)).
