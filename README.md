@@ -16,7 +16,7 @@ Mafrend brings global Map Notes, personal User Maps, private and public Place Co
 
 * **Android (Phones, Foldables & Tablets):** Install and update directly through [Zapstore (`com.mafrend.application`)](https://zapstore.dev/apps/com.mafrend.application) or from the [GitHub Releases](https://github.com/DestBro/mafrend-zapstore/releases) page of this repository.
 * **Web App (Zero Install, WebAssembly):** Open [web.mafrend.com](https://web.mafrend.com) in any modern desktop or mobile browser, with Nostr browser extension (`NIP-07`) and remote bunker (`NIP-46`) sign-in.
-* **Learn More, Roadmap & Protocol Docs:** Visit [mafrend.com](https://mafrend.com), [mafrend.com/about](https://mafrend.com/about), [mafrend.com/roadmap](https://mafrend.com/roadmap/), and [mafrend.com/developers](https://mafrend.com/developers).
+* **Learn More & Protocol Docs:** Visit [mafrend.com](https://mafrend.com), [mafrend.com/about](https://mafrend.com/about), and [mafrend.com/developers](https://mafrend.com/developers).
 
 ## What You Can Do on Mafrend
 
